@@ -25,7 +25,6 @@ html, body {
   font: 24px/1.1 'VT323', monospace;
 }
 
-/* CURSEUR PERSONNALISÉ (DESKTOP) */
 @media (pointer: fine) {
   body, button, label.btn, .grid, #resOrigBox, .th-back {
     cursor: none !important;
@@ -70,7 +69,6 @@ html, body {
   .custom-cursor { display: none; }
 }
 
-/* TEXTURE LÉGÈRE */
 .texture-overlay {
   position: fixed;
   inset: 0;
@@ -95,7 +93,6 @@ html, body {
   gap: 10px;
 }
 
-/* HUD HAUT */
 .hud-top {
   position: relative;
   z-index: 10;
@@ -188,7 +185,6 @@ html, body {
   display: block;
 }
 
-/* ÉCRANS */
 .screen {
   display: none;
   flex: 1;
@@ -201,7 +197,6 @@ html, body {
   display: flex;
 }
 
-/* PAGE D'ACCUEIL */
 .bg-pixels {
   position: fixed;
   inset: 0;
@@ -280,7 +275,6 @@ html, body {
   padding: 16px 28px;
 }
 
-/* CARTE PREVIEW À DROITE */
 .demo-card {
   background: var(--card);
   border: 4px solid var(--ink);
@@ -318,7 +312,6 @@ html, body {
   background: var(--card);
 }
 
-/* GALERIE HORIZONTALE + FLIP 3D (STYLE 100 BESTE PLAKATE) */
 .gallery-wrap {
   flex: 1;
   min-height: 0;
@@ -508,7 +501,6 @@ html, body {
   box-shadow: 2px 2px 0 var(--ink);
 }
 
-/* SÉLECTEUR DE DIFFICULTÉ (5s / 3s / 1s) */
 .diff-group {
   display: flex;
 }
@@ -529,7 +521,6 @@ html, body {
   color: var(--yellow);
 }
 
-/* HUD BAS */
 .hud-bottom {
   display: flex;
   justify-content: space-between;
@@ -572,7 +563,6 @@ button:active, label.btn:active {
   padding: 12px 20px;
 }
 
-/* ÉCRAN MÉMORISATION + BARRE TIMER */
 .watch-stage {
   flex: 1;
   display: flex;
@@ -645,7 +635,6 @@ button:active, label.btn:active {
   to { clip-path: inset(0 100% 0 0); }
 }
 
-/* ÉCRAN RECONSTRUCTION */
 .build-stage {
   flex: 1;
   min-height: 0;
@@ -658,8 +647,10 @@ button:active, label.btn:active {
 .grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(6, 1fr);
   aspect-ratio: 5 / 6;
   height: min(64vh, 540px);
+  width: auto;
   border: 4px solid var(--ink);
   box-shadow: 10px 10px 0 var(--ink);
   touch-action: none;
@@ -710,7 +701,6 @@ button:active, label.btn:active {
   outline-offset: 2px;
 }
 
-/* ÉCRAN RÉSULTAT */
 .result-stage {
   flex: 1;
   min-height: 0;
@@ -783,6 +773,7 @@ button:active, label.btn:active {
 .grid.s {
   aspect-ratio: 5 / 6;
   height: min(46vh, 340px);
+  width: auto;
 }
 
 .card {
@@ -815,7 +806,6 @@ button:active, label.btn:active {
   opacity: 0.7;
 }
 
-/* DIALOG + CURSEUR SYSTÈME */
 dialog {
   background: var(--card);
   color: var(--ink);
