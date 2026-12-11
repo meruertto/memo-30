@@ -5,7 +5,7 @@
   --yellow: #fff024;
   --card: #f4f1e8;
   --no: #e2402d;
-  --poster-ratio: 7 / 10;
+  --poster-ratio: 5 / 6;
 }
 
 * {
@@ -72,19 +72,21 @@ html, body {
 .texture-overlay {
   position: fixed;
   inset: 0;
-  z-index: 90;
+  z-index: 1;
   pointer-events: none;
   background-image:
     repeating-linear-gradient(
       0deg,
-      rgba(22, 20, 18, 0.04) 0 1px,
+      rgba(22, 20, 18, 0.03) 0 1px,
       transparent 1px 3px
     ),
-    radial-gradient(rgba(22, 20, 18, 0.06) 1px, transparent 0);
+    radial-gradient(rgba(22, 20, 18, 0.025) 1px, transparent 0);
   background-size: 100% 3px, 4px 4px;
 }
 
 .app {
+  position: relative;
+  z-index: 2;
   width: 100vw;
   height: 100dvh;
   display: flex;
@@ -131,8 +133,9 @@ html, body {
 }
 
 .color-strip span {
-  width: 18px;
-  height: 30px;
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1 / 1;
   display: block;
 }
 
@@ -180,9 +183,11 @@ html, body {
 }
 
 .pal-dots i {
-  width: 12px;
-  height: 12px;
+  width: 14px;
+  height: 14px;
+  aspect-ratio: 1 / 1;
   display: block;
+  flex-shrink: 0;
 }
 
 .screen {
@@ -286,7 +291,7 @@ html, body {
 .demo-stage {
   position: relative;
   height: min(58vh, 460px);
-  aspect-ratio: 5 / 6;
+  aspect-ratio: var(--poster-ratio);
   border: 3px solid var(--ink);
   background: var(--card);
   overflow: hidden;
@@ -303,12 +308,13 @@ html, body {
 
 .demo-img.on {
   display: block;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .demo-grid.on {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(6, 1fr);
   background: var(--card);
 }
 
@@ -581,7 +587,7 @@ button:active, label.btn:active {
 
 .poster {
   display: block;
-  height: 72vh;
+  height: 74vh;
   max-height: 100%;
   max-width: 88vw;
   width: auto;
@@ -648,8 +654,8 @@ button:active, label.btn:active {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   grid-template-rows: repeat(6, 1fr);
-  aspect-ratio: 5 / 6;
-  height: min(64vh, 540px);
+  aspect-ratio: var(--poster-ratio);
+  height: min(74vh, 620px);
   width: auto;
   border: 4px solid var(--ink);
   box-shadow: 10px 10px 0 var(--ink);
@@ -692,6 +698,7 @@ button:active, label.btn:active {
 .sw {
   width: 68px;
   height: 68px;
+  aspect-ratio: 1 / 1;
   padding: 0;
   box-shadow: 5px 5px 0 var(--ink);
 }
@@ -741,7 +748,8 @@ button:active, label.btn:active {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background: var(--card);
   opacity: 0;
   pointer-events: none;
   z-index: 2;
@@ -771,8 +779,8 @@ button:active, label.btn:active {
 }
 
 .grid.s {
-  aspect-ratio: 5 / 6;
-  height: min(46vh, 340px);
+  aspect-ratio: var(--poster-ratio);
+  height: min(56vh, 420px);
   width: auto;
 }
 
@@ -861,7 +869,7 @@ input[type=file] {
   .build-stage { flex-direction: column; gap: 16px; }
   .grid { height: auto; width: min(82vw, 320px); }
   .pal { grid-template-columns: repeat(4, 42px); }
-  .sw { width: 42px; height: 42px; }
+  .sw { width: 42px; height: 42px; aspect-ratio: 1 / 1; }
   .poster { height: auto; width: 85vw; max-height: 64vh; }
   .grid.s { height: auto; width: 42vw; }
 }
