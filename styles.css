@@ -876,157 +876,22 @@ input[type=file] {
 }
 
 @media (max-width: 767px) {
-  .app {
-    padding: 10px 12px 18px;
-    gap: 8px;
-  }
-
-  .intro-layout {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .intro-right {
-    display: none;
-  }
-
-  .row-txt {
-    font-size: 24px;
-  }
-
-  .row-icon {
-    height: 20px;
-  }
-
-  /* Галерея: больше воздуха и удобная компоновка кнопок */
-  .gallery-wrap {
-    padding: 8px 6px 10px;
-  }
-
-  .thumbs {
-    max-height: 290px;
-    gap: 14px;
-  }
-
-  .carousel-nav {
-    margin: 6px 0 14px;
-    gap: 6px;
-  }
-
-  .hud-bottom {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 14px;
-  }
-
-  .diff-group {
-    justify-content: center;
-  }
-
-  .hud-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    width: 100%;
-  }
-
-  .hud-actions button,
-  .hud-actions label.btn {
-    text-align: center;
-    padding: 9px 10px;
-    font-size: 21px;
-  }
-
-  .hud-actions .cta {
-    grid-column: 1 / -1;
-    padding: 13px 16px;
-    font-size: 12px;
-  }
-
-  /* Экран сборки */
-  .build-stage {
-    flex-direction: column;
-    gap: 14px;
-  }
-
-  .grid {
-    height: auto;
-    width: min(82vw, 310px);
-  }
-
-  .pal {
-    grid-template-columns: repeat(4, 42px);
-  }
-
-  .sw {
-    width: 42px;
-    height: 42px;
-    aspect-ratio: 1 / 1;
-  }
-
-  .poster {
-    height: auto;
-    width: 85vw;
-    max-height: 64vh;
-  }
-
-  /* Экран результата: убираем наезд кнопок на карточку */
-  .result-stage {
-    gap: 10px;
-    align-content: center;
-  }
-
-  .two {
-    gap: 14px;
-  }
-
-  .res-col {
-    gap: 8px;
-  }
-
-  .res-ico {
-    width: 38px;
-    height: 34px;
-  }
-
-  .grid.s {
-    height: auto;
-    width: 36vw;
-    max-width: 145px;
-  }
-
-  .card {
-    width: 100%;
-    max-width: 100%;
-    padding: 10px 14px;
-    font-size: 19px;
-    line-height: 1.05;
-  }
-
-  .card p {
-    margin: 0 0 4px;
-  }
-
-  .verdict {
-    font-size: 10px;
-    line-height: 1.35;
-    padding: 6px 8px;
-    margin-bottom: 8px !important;
-  }
-
-  .hud-bottom.end .hud-actions {
-    display: flex;
-    justify-content: flex-end;
-    gap: 10px;
-  }
-
-  .hud-bottom.end .hud-actions button {
-    padding: 8px 14px;
-    font-size: 20px;
-  }
-
-  .hud-bottom.end .hud-actions .cta {
-    font-size: 11px;
-    padding: 10px 14px;
-  }
+  .app { padding: 12px 12px 24px; }
+  .intro-layout { grid-template-columns: 1fr; gap: 20px; }
+  .intro-right { display: none; }
+  .row-txt { font-size: 24px; }
+  .row-icon { height: 20px; }
+  .thumbs { max-height: 360px; gap: 14px; }
+  .carousel-nav { margin: 8px 0 14px; }
+  .hud-bottom { flex-direction: column; align-items: center; gap: 14px; }
+  .diff-group { justify-content: center; margin-bottom: 4px; }
+  .hud-actions { justify-content: center; }
+  .build-stage { flex-direction: column; gap: 16px; }
+  .grid { height: auto; width: min(82vw, 320px); }
+  .pal { grid-template-columns: repeat(4, 42px); }
+  .sw { width: 42px; height: 42px; aspect-ratio: 1 / 1; }
+  .poster { height: auto; width: 85vw; max-height: 64vh; }
+  .grid.s { height: auto; width: 42vw; }
+  .res-col { gap: 12px; }
+  .card { width: min(86vw, 340px); margin: 0 auto 8px; padding: 14px 18px; }
 }
